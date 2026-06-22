@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mod",
+  "main": "worker/index.ts",
+  "upload_source_maps": true,
+  "compatibility_date": "2026-06-17",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "viteapp",
+      "database_id": "9909fa7a-c277-4b38-96bf-b97a8008dece"
+    }
+  ]
+}
